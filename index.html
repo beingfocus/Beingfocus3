@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEING FOCUS | Reclaim Your Mind</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --accent: #FF0033; /* Strategic Crimson */
+            --text-main: #FFFFFF;
+            --text-dim: #777777;
+            --dot-glow: rgba(255, 0, 51, 0.5);
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Subtle Grain Overlay */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: 0.02;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 6vw;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start; /* Left Aligned */
+            text-align: left;
+        }
+
+        /* HEADSPACE DOT (The Focus Orb) */
+        .focus-dot {
+            width: 18px;
+            height: 18px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            margin-bottom: 30px;
+            box-shadow: 0 0 25px var(--dot-glow);
+            animation: breathe 4s infinite ease-in-out;
+        }
+
+        @keyframes breathe {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.2); opacity: 1; box-shadow: 0 0 40px var(--accent); }
+        }
+
+        /* BRAND NAME: 6vw */
+        .brand-name {
+            font-size: 6vw;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -0.05em;
+            line-height: 0.9;
+            margin: 0;
+        }
+
+        .highlight { color: var(--accent); }
+
+        /* TAGLINE: 5vw */
+        .tagline {
+            font-size: 5vw;
+            font-weight: 300;
+            letter-spacing: -0.03em;
+            line-height: 1;
+            margin: 10px 0 40px 0;
+            color: var(--text-dim);
+        }
+
+        /* MINIMAL INFO BLOCKS */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 100px;
+            margin-top: 50px;
+            max-width: 900px;
+        }
+
+        .info-block h4 {
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            font-size: 0.75rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .info-block p {
+            font-size: 1rem;
+            color: var(--text-dim);
+            margin: 0;
+        }
+
+        /* ACTION BUTTON */
+        .cta {
+            margin-top: 60px;
+            background: var(--text-main);
+            color: var(--bg);
+            padding: 18px 45px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .cta:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 0, 51, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .brand-name { font-size: 12vw; }
+            .tagline { font-size: 10vw; }
+            .info-grid { grid-template-columns: 1fr; gap: 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <section class="hero">
+            <div class="focus-dot"></div>
+
+            <h1 class="brand-name">
+                BEING <span class="highlight">FOCUS</span>
+            </h1>
+            
+            <h2 class="tagline">
+                Reclaim your mind.
+            </h2>
+
+            <div class="info-grid">
+                <div class="info-block">
+                    <h4>The Crisis</h4>
+                    <p>Our collective attention has fallen to 8 seconds. Social platforms are engineered to monopolize your presence through algorithmic hooks.</p>
+                </div>
+                <div class="info-block">
+                    <h4>The Protocol</h4>
+                    <p>We replace digital exhaustion with 90-minute deep work cycles, supported by real-time cognitive tracking and mindful coaching.</p>
+                </div>
+                <div class="info-block">
+                    <h4>The Evolution</h4>
+                    <p>From a digital foundation to physical mindful cafes. We are building a sanctuary for focus in an age of intrusion.</p>
+                </div>
+                <div class="info-block">
+                    <h4>Real Impact</h4>
+                    <p>Designed to combat ADHD-like symptoms triggered by hyper-stimulation. Restore your baseline concentration today.</p>
+                </div>
+            </div>
+
+            <a href="#" class="cta">Initiate Protocol</a>
+        </section>
+    </div>
+
+</body>
+</html>
